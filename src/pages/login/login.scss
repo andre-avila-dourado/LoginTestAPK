@@ -1,0 +1,21 @@
+page-login {
+  .top-row{
+    height: 40%;
+    text-align: center;
+    padding-top: 50px;
+  }
+  .iog_ionic {
+    width: 50%;
+    height: auto;
+    border-radius: 3px !important; 
+  }
+}
+.changeToast{
+  .toast-wrapper {
+    opacity: 0.7; 
+    border-radius: 3px !important; 
+    text-align: center; 
+    font-weight: 500;
+    background: color($colors, danger);
+    }
+}

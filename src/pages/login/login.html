@@ -1,0 +1,76 @@
+<ion-content id="login" class="login-content" padding>
+
+  <form [formGroup]="loginForm" (submit)="loginUser()" novalidate>
+
+    <ion-row class="top-row">
+      <ion-col>
+        <a class="item" href="#"
+          onclick="window.open('http://www.airsistemasweb.com.br/website/', '_system', 'location=yes'); return false;">
+          <img class="iog_ionic" src="assets/imgs/logo.png"></a>
+      </ion-col>
+    </ion-row>
+
+    <div class="row responsive-md">
+      <div class="col col-50 col-offset-25">
+
+        <ion-row class="bottom-row">
+          <ion-col class="login-button">
+            <ion-item>
+              <ion-label stacked>Email</ion-label>
+              <ion-input #email formControlName="email" type="email" maxlength="50"
+                [class.invalid]="!loginForm.controls.email.valid && loginForm.controls.email.dirty"></ion-input>
+            </ion-item>
+          </ion-col>
+        </ion-row>
+
+        <ion-row class="bottom-row">
+          <ion-col class="login-button">
+            <ion-item class="error-message" *ngIf="!loginForm.controls.email.valid  && loginForm.controls.email.dirty">
+              <p>Place inform valid e-mail.</p>
+            </ion-item>
+          </ion-col>
+        </ion-row>
+
+
+        <ion-row class="bottom-row">
+          <ion-col class="login-button">
+            <ion-item>
+              <ion-label stacked>Password</ion-label>
+              <ion-input type="password" #password formControlName="password" maxlength="50"
+                [class.invalid]="!loginForm.controls.password.valid && loginForm.controls.password.dirty"></ion-input>
+            </ion-item>
+          </ion-col>
+        </ion-row>
+
+
+        <ion-row class="bottom-row">
+          <ion-col class="login-button">
+            <ion-item class="error-message"
+              *ngIf="!loginForm.controls.password.valid  && loginForm.controls.password.dirty">
+              <p>Your password must be at least 6 digits.</p>
+            </ion-item>
+          </ion-col>
+        </ion-row>
+
+
+        <ion-row class="bottom-row">
+          <ion-col>
+            <button ion-button block type="submit">Login</button>
+          </ion-col>
+        </ion-row>
+
+
+        <ion-row class="bottom-row">
+          <ion-col class="login-button">
+            <button ion-button clear (click)="createUser()">Cadastrar</button>
+          </ion-col>
+          <ion-col class="login-button">
+            <button ion-button clear (click)="resetPassword()">Esqueceu senha?</button>
+          </ion-col>
+        </ion-row>
+      </div>
+    </div>
+
+
+  </form>
+</ion-content>

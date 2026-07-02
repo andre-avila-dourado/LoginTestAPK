@@ -1,0 +1,21 @@
+<ion-header>
+  <ion-navbar color='navbarColor' text-center>
+      <button ion-button menuToggle>
+        <ion-icon name="menu"></ion-icon>
+      </button>
+      <ion-title class="">Home</ion-title>
+  </ion-navbar>
+  </ion-header>
+  <ion-content padding>
+      <ion-row class="top-row" text-center>
+        <ion-col>
+          <h1 class="label-logo">Welcome!</h1>
+          <p class="label-description">Your e-mail <b>success</b> authenticade.
+        </ion-col>
+      </ion-row>
+      <ion-row class="bottom-row">
+        <ion-col class="login-button">
+          <button ion-button block (click)="logOut()">Logout</button>
+        </ion-col>
+      </ion-row>
+  </ion-content>

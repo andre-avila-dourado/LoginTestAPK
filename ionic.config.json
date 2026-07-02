@@ -1,0 +1,7 @@
+{
+  "name": "loginTeste",
+  "integrations": {
+    "cordova": {}
+  },
+  "type": "ionic-angular"
+}
